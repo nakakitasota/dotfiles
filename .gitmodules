@@ -1,0 +1,3 @@
+[submodule "etc/windows/mayu/shin-geta.nodoka"]
+	path = etc/windows/mayu/shin-geta.nodoka
+	url = https://github.com/nakakitasota/shin-geta.nodoka.git
