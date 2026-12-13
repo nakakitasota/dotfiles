@@ -11,11 +11,11 @@ set guioptions-=b
 
 " font
 if has("win64")
-    set guifont=HackGen\ Console\ NF:h11
+    set guifont=UDEV\ Gothic\ NF:h11
 elseif has("mac")
-    set guifont=HackGen\ Console\ NF:h16
+    set guifont=UDEV\ Gothic\ NF:h16
 elseif has("linux")
-    set guifont=HackGen\ Console\ NF\ 14
+    set guifont=UDEV\ Gothic\ NF\ 14
 endif
 
 " input method control
