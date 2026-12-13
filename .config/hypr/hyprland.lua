@@ -222,13 +222,17 @@ hl.bind(mainMod .. " + ALT + K",   hl.dsp.window.resize({ x = 0,   y = -32, rela
 hl.bind(mainMod .. " + ALT + L",   hl.dsp.window.resize({ x = 32,  y = 0,   relative = true }), { repeating = true })
 hl.bind(mainMod .. " + mouse:273", hl.dsp.window.resize(), { mouse = true }) -- right click
 
--- Switch workspaces with mainMod + [0-9]
--- Move active window to a workspace with mainMod + SHIFT + [0-9]
-for i = 1, 10 do
+-- Switch workspaces with mainMod + [1-9]
+-- Move active window to a workspace with mainMod + SHIFT + [1-9]
+for i = 1, 9 do
     local key = i % 10 -- 10 maps to key 0
     hl.bind(mainMod .. " + " .. key,                   hl.dsp.focus({ workspace = i }))
     hl.bind(mainMod .. " + SHIFT + " .. key, hl.dsp.window.move({ workspace = i }))
 end
+
+-- Special workspace (scratchpad)
+hl.bind(mainMod .. " + 0",         hl.dsp.workspace.toggle_special("scratchpad"))
+hl.bind(mainMod .. " + SHIFT + 0", hl.dsp.window.move({ workspace = "special:scratchpad" }))
 
 -- Switch to next/prev workspace
 hl.bind(mainMod .. "+ CONTROL + L", hl.dsp.focus({ workspace = "e+1" }))
